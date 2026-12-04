@@ -1,3 +1,6 @@
+# this project may be a better solution
+https://github.com/weaselway/weaselway
+
 # wslg-sway
 Let WSLG use the Sway compositor
 
